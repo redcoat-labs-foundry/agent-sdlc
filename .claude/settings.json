@@ -6,5 +6,8 @@
         "repo": "pbredenberg/agent-sdlc"
       }
     }
+  },
+  "enabledPlugins": {
+    "agent-sdlc@agent-sdlc-marketplace": true
   }
 }
